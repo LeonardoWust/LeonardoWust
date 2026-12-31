@@ -19,7 +19,7 @@
 - 💻 Freelancer front-end na **Cresay**, agência de marketing — entrego sites e ajudo na prospecção de clientes
 - 🔧 Também trabalho no negócio da família, a **Central das Ferragens**
 - 🚀 Objetivo atual: transformar o freelance na Cresay na minha renda principal
-- 🌱 Estudando back-end (Node.js/Express) e banco de dados (MySQL) pra sair do front puro
+- 🌱 Aprofundando React, TypeScript e Tailwind CSS, e estudando Node.js
 
 ---
 
@@ -45,7 +45,7 @@
 **Squad Magnus** — Landing page para personal trainer, projeto de cliente entregue via Cresay.
 🔗 [https://github.com/LeonardoWust/Squad-Magnus] (https://squad-magnus.com.br/)
 
-**API de Imóveis (em desenvolvimento)** — Backend em Node.js/Express com CRUD completo (GET, POST, PUT, DELETE), estudo aplicado de arquitetura de API antes de integrar com MySQL.
+**Construtora Torrense(em desenvolvimento)** - Site com lista de imóveis, filtro por status, página de detalhes e painel administrativo com login para cadastrar, editar e excluir imóveis. Feito com React, TypeScript, Tailwind CSS e Supabase.
 
 🔗 [https://github.com/LeonardoWust/Construtora-Torrense)
 
@@ -68,4 +68,4 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:B91C1C,100:0D0D0D&height=100&section=footer" width="100%" />
 </p>
 
-<p align="center"><i>Aberto a oportunidades de freelance e parcerias em desenvolvimento web.</i></p>
+<p align="center"><i>Aberto a oportunidades de estágio em desenvolvimento front-end.</i></p>
